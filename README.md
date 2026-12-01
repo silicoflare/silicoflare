@@ -1,4 +1,4 @@
-<h1 align="center"\>It's SilicoFlare!</h1>
+<!-- <h1 align="center"\>It's SilicoFlare!</h1> -->
 
 <!--- 🔭 I’m currently working on **[Pragma](https://github.com/pragmahq)**
 - ✨ I specialize in **fullstack web development and CLI tools**  
@@ -13,29 +13,29 @@
 <table><tbody><tr><td><a href="https://octo-ring.com/"><img src="https://octo-ring.com/static/img/widget/top.png" width="99%" alt="Octo Ring logo" align="top"></a><br><a href="https://octo-ring.com/p/silicoflare/prev"><img src="https://octo-ring.com/static/img/widget/prev.png" width="33%" alt="previous" align="top" title="previous profile"></a><a href="https://octo-ring.com/p/silicoflare/random"><img src="https://octo-ring.com/static/img/widget/random.png" width="33%" alt="random" align="top" title="random profile"></a><a href="https://octo-ring.com/p/silicoflare/next"><img src="https://octo-ring.com/static/img/widget/next.png" width="33%" alt="next" align="top" title="next profile"></a><br><a href="https://octo-ring.com/"><img src="https://octo-ring.com/static/img/widget/bottom.png" width="99%" alt="check out other GitHub profiles in the Octo Ring" align="top"></a></td></tr></tbody></table> 
 -->
 
-
-## Stats
 <p align="center">
-  <img alt="User stats" src="https://github-readme-stats.vercel.app/api?username=silicoflare&show_icons=true&theme=transparent"><br>
-  <img alt="Language stats" src="https://github-readme-stats.vercel.app/api/top-langs/?username=silicoflare&theme=transparent">
-  <!--<img src="https://github-readme-streak-stats.herokuapp.com?user=silicoflare&theme=transparent&border_radius=5.1" alt="GitHub Streak" />-->
+  <a href="https://gh-stats.com">
+    <img src="https://gh-stats.hy-pr.link/api/silicoflare?widgets=name%2Cgrade%2Cimpact%2Cfocus%2Clanguages%2Cstreaks&streaks.color=%23fb923c" />
+  </a>
 </p>
 
+<!--
 ---
 <br><br>
 
 ## Projects
 <p align="center">
-<!-- <a href="https://github.com/silicoflare/rapport"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=rapport" alt="Rapport" /></a> -->
+<a href="https://github.com/silicoflare/rapport"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=rapport" alt="Rapport" /></a> 
 <a href="https://github.com/silicoflare/envy"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=envy" alt="Envy" /></a>
 <a href="https://github.com/silicoflare/pesu-tix"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=pesu-tix" alt="PESU-tix" /></a>
 <a href="https://github.com/silicoflare/confidant"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=confidant" alt="Confidant" /></a>
-<!-- <a href="https://github.com/silicoflare/safe-cli"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=safe-cli" alt="safe-cli" /></a> -->
+<a href="https://github.com/silicoflare/safe-cli"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=safe-cli" alt="safe-cli" /></a>
 <a href="https://github.com/Samprith002/vroomify"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=Samprith002&repo=vroomify" alt="Vroomify" /></a>
 <a href="https://github.com/silicoflare/docker-hadoop"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=docker-hadoop" alt="docker-hadoop" /></a>
 <a href="https://github.com/silicoflare/silicodrive"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=silicodrive" alt="silicodrive" /></a>
 <a href="https://github.com/silicoflare/formista"><img src="https://github-readme-stats.vercel.app/api/pin/?theme=transparent&show_owner=false&description_lines_count=2&username=silicoflare&repo=formista" alt="formista" /></a>
 </p>
+-->
 
 <!--
 ---
