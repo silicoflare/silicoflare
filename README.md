@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://gh-stats.com">
-    <img src="https://gh-stats.hy-pr.link/api/silicoflare?widgets=name%2Cgrade%2Cimpact%2Cfocus%2Clanguages%2Cstreaks&streaks.color=%23fb923c" />
+    <img src="https://gh-stats.hy-pr.link/api/silicoflare?widgets=name%2Cgrade%2Cimpact%2Cfocus%2Clanguages%2Cstreaks&streaks.color=%23fb923c&theme=onyx" />
   </a>
 </p>
 
